@@ -1,3 +1,5 @@
+<img src="workflow/icon.png" width="128" alt="Toggle Notification Center Hot Corner icon">
+
 # Toggle Notification Center Hot Corner for Alfred
 
 Turn the top-right Hot Corner on or off from Alfred. Type `hotcorner` and press Return.
