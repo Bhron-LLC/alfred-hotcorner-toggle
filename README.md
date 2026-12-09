@@ -20,6 +20,19 @@ Handy when the corner keeps opening Notification Center while you work near the 
 
 `workflow/toggle.zsh` reads the setting with `defaults read com.apple.dock wvous-tr-corner`, writes `12` (Notification Center) or `0` (disabled), and runs `killall Dock`. The other corners and the rest of your Dock settings are left alone.
 
+## FAQ
+
+**How do I quickly turn off the Notification Center Hot Corner on a Mac?**
+Type `hotcorner` in Alfred and press Return. It turns the top-right Hot Corner off, and the next time back on, without opening System Settings.
+
+**Why does the corner of my Mac screen keep opening Notification Center?**
+That's the top-right Hot Corner. This workflow switches it off while you work near the top of the screen and back on when you want it.
+
+**What exactly does it change?**
+Only the top-right Hot Corner. The Dock restarts to apply it, and a notification tells you which way it went.
+
+More Mac tools from Bhron: [bhron.org/productivity](https://bhron.org/productivity/) · [all Bhron projects on GitHub](https://github.com/Bhron-LLC).
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Made by [Bhron](https://bhron.org/productivity/#shelf).
